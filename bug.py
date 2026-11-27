@@ -1,4 +1,4 @@
-from tabulate import tabulate
+# from tabulate import tabulate
 
 ## Asking user for the inputss
 project_name = input("Enter the project Name :::")
